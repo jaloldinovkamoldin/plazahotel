@@ -1,0 +1,334 @@
+
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>LUXE HOTEL | Premium Mehmonxona</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<header class="header">
+  <nav class="navbar">
+    <a href="#home" class="logo">plaza<span>HOTEL.</span></a>
+
+    <div class="nav-links" id="navLinks">
+      <a href="#home">Bosh sahifa</a>
+      <a href="#rooms">Xonalar</a>
+      <a href="#services">Xizmatlar</a>
+      <a href="#gallery">Galereya</a>
+      <a href="#contact">Aloqa</a>
+    </div>
+
+    <div class="nav-actions">
+      <button id="themeBtn" class="theme-btn">🌙</button>
+      <a href="#booking" class="nav-book">Xona band qilish</a>
+      <button id="menuBtn" class="menu-btn">☰</button>
+    </div>
+  </nav>
+</header>
+
+<main>
+
+<section class="hero" id="home">
+  <div class="hero-shade"></div>
+  <div class="hero-content">
+    <span class="gold-label">PREMIUM HOTEL EXPERIENCE</span>
+    <h1>Hashamat va<br><span>qulaylik maskani</span></h1>
+    <p>Unutilmas dam olish, yuqori darajadagi xizmat va shinam xonalar sizni kutmoqda.</p>
+    <a href="#rooms" class="gold-btn">Xonalarni ko‘rish →</a>
+  </div>
+  <div class="hero-info">
+    <span>✦ 5 yulduzli xizmat</span>
+    <span>✦ Premium xonalar</span>
+    <span>✦ 24/7 xizmat</span>
+  </div>
+</section>
+
+<section class="booking-section" id="booking">
+  <div class="section-title">
+    <span class="gold-label">ONLINE BRON QILISH</span>
+    <h2>O‘zingizga mos xonani tanlang</h2>
+    <p>Sanalarni va xona turini belgilang.</p>
+  </div>
+
+  <div class="booking-box">
+    <div class="form-field">
+      <label>Kirish sanasi</label>
+      <input type="date" id="checkin">
+    </div>
+
+    <div class="form-field">
+      <label>Chiqish sanasi</label>
+      <input type="date" id="checkout">
+    </div>
+
+    <div class="form-field">
+      <label>Xona turi</label>
+      <select id="roomType">
+        <option value="all">Barcha xonalar</option>
+        <option value="Lyuks">Lyuks</option>
+        <option value="Polulyuks">Polulyuks</option>
+      </select>
+    </div>
+
+    <div class="form-field">
+      <label>Mehmonlar soni</label>
+      <select id="guests">
+        <option value="1">1 kishi</option>
+        <option value="2" selected>2 kishi</option>
+        <option value="3">3 kishi</option>
+        <option value="4">4 kishi</option>
+      </select>
+    </div>
+
+    <button id="searchRooms" class="gold-btn search-button">Xonalarni qidirish</button>
+  </div>
+
+  <div class="demo-note">
+    ⚠️ Narxlar va xona mavjudligi namoyish uchun. Haqiqiy bron uchun backend va to‘lov tizimi ulanishi kerak.
+  </div>
+</section>
+
+<section class="rooms-section" id="rooms">
+  <div class="section-title">
+    <span class="gold-label">BIZNING XONALAR</span>
+    <h2>Hashamatli xonalarimiz</h2>
+    <p>Har bir xona sizning qulayligingiz uchun yaratilgan.</p>
+  </div>
+
+  <div class="room-grid" id="roomList">
+
+    <article class="room-card">
+      <div class="room-image">
+        <img src="https://images.unsplash.com/photo-1611892440504-42a792e24d32?auto=format&fit=crop&w=1000&q=85" alt="Lyuks mehmonxona xonasi">
+        <span class="room-label">PREMIUM</span>
+      </div>
+      <div class="room-details">
+        <span class="room-type">LYUKS</span>
+        <h3>Royal Lyuks</h3>
+        <p>Keng yotoqxona, alohida dam olish maydoni va hashamatli hammom.</p>
+        <div class="room-features">
+          <span>🛏 2 kishilik</span>
+          <span>📐 45 m²</span>
+          <span>📶 Wi-Fi</span>
+        </div>
+        <div class="room-bottom">
+          <div><strong>850 000</strong><small>so‘m / tun</small></div>
+          <button class="room-book" data-room="1">Band qilish</button>
+        </div>
+      </div>
+    </article>
+
+    <article class="room-card">
+      <div class="room-image">
+        <img src="https://images.unsplash.com/photo-1590490360182-c33d57733427?auto=format&fit=crop&w=1000&q=85" alt="Polulyuks mehmonxona xonasi">
+        <span class="room-label">POPULAR</span>
+      </div>
+      <div class="room-details">
+        <span class="room-type">POLULYUKS</span>
+        <h3>Comfort Polulyuks</h3>
+        <p>Zamonaviy dizayn, qulay yotoq va shinam dam olish muhiti.</p>
+        <div class="room-features">
+          <span>🛏 2 kishilik</span>
+          <span>📐 32 m²</span>
+          <span>📶 Wi-Fi</span>
+        </div>
+        <div class="room-bottom">
+          <div><strong>550 000</strong><small>so‘m / tun</small></div>
+          <button class="room-book" data-room="2">Band qilish</button>
+        </div>
+      </div>
+    </article>
+
+    <article class="room-card">
+      <div class="room-image">
+        <img src="https://images.unsplash.com/photo-1591088398332-8a7791972843?auto=format&fit=crop&w=1000&q=85" alt="VIP lyuks xona">
+        <span class="room-label">VIP</span>
+      </div>
+      <div class="room-details">
+        <span class="room-type">LYUKS</span>
+        <h3>VIP Lyuks</h3>
+        <p>Katta xona, yumshoq mebellar va alohida dam olish zonasi.</p>
+        <div class="room-features">
+          <span>🛏 3 kishilik</span>
+          <span>📐 60 m²</span>
+          <span>📶 Wi-Fi</span>
+        </div>
+        <div class="room-bottom">
+          <div><strong>1 200 000</strong><small>so‘m / tun</small></div>
+          <button class="room-book" data-room="3">Band qilish</button>
+        </div>
+      </div>
+    </article>
+
+    <article class="room-card">
+      <div class="room-image">
+        <img src="https://images.unsplash.com/photo-1566665797739-1674de7a421a?auto=format&fit=crop&w=1000&q=85" alt="Oilaviy mehmonxona xonasi">
+      </div>
+      <div class="room-details">
+        <span class="room-type">POLULYUKS</span>
+        <h3>Family Polulyuks</h3>
+        <p>Oila bilan dam olish uchun keng va shinam xona.</p>
+        <div class="room-features">
+          <span>🛏 4 kishilik</span>
+          <span>📐 40 m²</span>
+          <span>📶 Wi-Fi</span>
+        </div>
+        <div class="room-bottom">
+          <div><strong>700 000</strong><small>so‘m / tun</small></div>
+          <button class="room-book" data-room="4">Band qilish</button>
+        </div>
+      </div>
+    </article>
+
+    <article class="room-card">
+      <div class="room-image">
+        <img src="https://images.unsplash.com/photo-1616594039964-ae9021a400a0?auto=format&fit=crop&w=1000&q=85" alt="Deluxe xona">
+      </div>
+      <div class="room-details">
+        <span class="room-type">LYUKS</span>
+        <h3>Deluxe Lyuks</h3>
+        <p>Chiroyli interyer va yuqori darajadagi qulaylik.</p>
+        <div class="room-features">
+          <span>🛏 2 kishilik</span>
+          <span>📐 50 m²</span>
+          <span>📶 Wi-Fi</span>
+        </div>
+        <div class="room-bottom">
+          <div><strong>950 000</strong><small>so‘m / tun</small></div>
+          <button class="room-book" data-room="5">Band qilish</button>
+        </div>
+      </div>
+    </article>
+
+    <article class="room-card">
+      <div class="room-image">
+        <img src="https://images.unsplash.com/photo-1611892440504-42a792e24d32?auto=format&fit=crop&w=1000&q=85" alt="Standard polulyuks xona">
+      </div>
+      <div class="room-details">
+        <span class="room-type">POLULYUKS</span>
+        <h3>Standard Polulyuks</h3>
+        <p>Hamyonbop narx va kerakli barcha qulayliklar.</p>
+        <div class="room-features">
+          <span>🛏 2 kishilik</span>
+          <span>📐 28 m²</span>
+          <span>📶 Wi-Fi</span>
+        </div>
+        <div class="room-bottom">
+          <div><strong>450 000</strong><small>so‘m / tun</small></div>
+          <button class="room-book" data-room="6">Band qilish</button>
+        </div>
+      </div>
+    </article>
+
+  </div>
+  <p id="emptyRooms" class="empty-message" hidden>Bu shartlarga mos xona topilmadi.</p>
+</section>
+
+<section class="services-section" id="services">
+  <div class="section-title">
+    <span class="gold-label">BIZNING XIZMATLAR</span>
+    <h2>Siz uchun barcha qulayliklar</h2>
+  </div>
+
+  <div class="services-grid">
+    <div class="service-card"><span>🍽️</span><h3>Restoran</h3><p>Mazali taomlar va ichimliklar.</p></div>
+    <div class="service-card"><span>🏊</span><h3>Hovuz</h3><p>Dam olish va hordiq chiqarish.</p></div>
+    <div class="service-card"><span>📶</span><h3>Bepul Wi-Fi</h3><p>Yuqori tezlikdagi internet.</p></div>
+    <div class="service-card"><span>🚗</span><h3>Avtoturargoh</h3><p>Mehmonlar uchun qulay parking.</p></div>
+    <div class="service-card"><span>🛎️</span><h3>24/7 xizmat</h3><p>Har doim yordam berishga tayyormiz.</p></div>
+    <div class="service-card"><span>🧹</span><h3>Tozalash</h3><p>Xonalarda kundalik tozalik.</p></div>
+  </div>
+</section>
+
+<section class="gallery-section" id="gallery">
+  <div class="section-title">
+    <span class="gold-label">FOTO GALEREYA</span>
+    <h2>Mehmonxonamiz muhiti</h2>
+  </div>
+
+  <div class="carousel" id="carousel">
+    <div class="gallery-slide active">
+      <img src="https://images.unsplash.com/photo-1611892440504-42a792e24d32?auto=format&fit=crop&w=1600&q=85" alt="Mehmonxona yotoqxonasi">
+      <div class="gallery-caption"><h3>Hashamatli xonalar</h3><p>Qulaylik va go‘zallik uyg‘unligi</p></div>
+    </div>
+
+    <div class="gallery-slide">
+      <img src="https://images.unsplash.com/photo-1571896349842-33c89424de2d?auto=format&fit=crop&w=1600&q=85" alt="Mehmonxona hovuzi">
+      <div class="gallery-caption"><h3>Dam olish maskani</h3><p>Unutilmas dam olish</p></div>
+    </div>
+
+    <div class="gallery-slide">
+      <img src="https://images.unsplash.com/photo-1566073771259-6a8506099945?auto=format&fit=crop&w=1600&q=85" alt="Mehmonxona binosi">
+      <div class="gallery-caption"><h3>Premium muhit</h3><p>Har bir lahza siz uchun</p></div>
+    </div>
+
+    <button class="gallery-arrow prev" id="prevSlide">❮</button>
+    <button class="gallery-arrow next" id="nextSlide">❯</button>
+    <div class="gallery-dots" id="galleryDots"></div>
+  </div>
+</section>
+
+<section class="contact-section" id="contact">
+  <span class="gold-label">ALOQA</span>
+  <h2>Sizni mehmonimiz sifatida kutamiz!</h2>
+  <p>Mehmonxona haqida batafsil ma'lumot olish uchun biz bilan bog‘laning.</p>
+  <a href="mailto:info@luxehotel.uz" class="gold-btn">Biz bilan bog‘lanish</a>
+</section>
+
+</main>
+
+<footer>
+  <a href="#home" class="logo">LUXE<span>HOTEL.</span></a>
+  <p>© 2026 LUXE HOTEL. Barcha huquqlar himoyalangan.</p>
+  <a href="#home">Yuqoriga ↑</a>
+</footer>
+
+<!-- BRON OYNASI -->
+<div class="modal" id="bookingModal">
+  <div class="modal-content">
+    <button class="close-btn" id="closeModal">✕</button>
+    <span class="gold-label">XONA BAND QILISH</span>
+    <h2>Bron ma'lumotlari</h2>
+
+    <div id="selectedRoom" class="selected-room"></div>
+
+    <form id="bookingForm">
+      <label>Ism familiya</label>
+      <input type="text" id="guestName" placeholder="Ism familiyangiz" required minlength="3">
+
+      <label>Telefon raqam</label>
+      <input type="tel" id="guestPhone" placeholder="+998 90 123 45 67" required pattern="^\+?[0-9\s()-]{9,20}$">
+
+      <label>Kirish sanasi</label>
+      <input type="date" id="modalCheckin" required>
+
+      <label>Chiqish sanasi</label>
+      <input type="date" id="modalCheckout" required>
+
+      <label>Xona raqami</label>
+      <select id="roomNumber" required></select>
+
+      <label>Mehmonlar soni</label>
+      <select id="modalGuests">
+        <option value="1">1 kishi</option>
+        <option value="2" selected>2 kishi</option>
+        <option value="3">3 kishi</option>
+        <option value="4">4 kishi</option>
+      </select>
+
+      <div class="total-price" id="totalPrice">Jami: 0 so‘m</div>
+
+      <button type="submit" class="gold-btn submit-btn">Bronni tasdiqlash</button>
+    </form>
+
+    <div id="bookingMessage"></div>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
